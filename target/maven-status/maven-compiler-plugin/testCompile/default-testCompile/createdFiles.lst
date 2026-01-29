@@ -1,0 +1,8 @@
+framework\driver\DriverFactory.class
+framework\listeners\ExtentTestListener.class
+framework\pages\NaukriLoginPage.class
+tests\NaukriLoginLogoutTest.class
+framework\reports\ExtentReportManager.class
+framework\base\BasePage.class
+framework\base\BaseTest.class
+framework\config\ConfigReader.class

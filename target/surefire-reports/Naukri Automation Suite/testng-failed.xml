@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Naukri Automation Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Login and Logout Tests(failed)" verbose="0">
+    <classes>
+      <class name="tests.NaukriLoginLogoutTest">
+        <methods>
+          <include name="testLoginAndLogout"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="tearDownSuite"/>
+        </methods>
+      </class> <!-- tests.NaukriLoginLogoutTest -->
+    </classes>
+  </test> <!-- Login and Logout Tests(failed) -->
+</suite> <!-- Failed suite [Naukri Automation Suite] -->
